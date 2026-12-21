@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sticky notes: notes on your desktop, synced to your phone</title>
+<meta name="description" content="Sticky notes, lists and reminders that sit right on your Windows desktop and show up on your Android phone within seconds. Download for Windows or Android.">
+<meta name="theme-color" content="#25347A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sticky notes: write it on your desktop, find it on your phone">
+<meta property="og:description" content="Notes, lists and reminders that sit on your Windows desktop and sync to your Android phone within seconds.">
+<meta property="og:url" content="https://om-godsire.github.io/StickyNotes/">
+<link rel="canonical" href="https://om-godsire.github.io/StickyNotes/">
+<meta property="og:image" content="https://om-godsire.github.io/StickyNotes/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A white note on a desktop and its yellow carbon copy on a phone, both reading: buy batteries, call mum at 6.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sticky notes: write it on your desktop, find it on your phone">
+<meta name="twitter:description" content="Notes, lists and reminders on your Windows desktop, synced to your Android phone.">
+<meta name="twitter:image" content="https://om-godsire.github.io/StickyNotes/og-image.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/caveat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(/android/i.test(navigator.userAgent))document.documentElement.classList.add('is-android');</script>
+</head>
+<body>
+<a class="skip" href="#download">Skip to downloads</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#" aria-label="Sticky notes, back to top">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 6h48v38L42 58H8z" fill="#FFE866"/><path d="M56 44H42v14z" fill="#FFD83A"/><path d="M32 18v20M22 28h20" stroke="#24211C" stroke-width="5" stroke-linecap="round"/></svg>
+      <span>Sticky notes</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#journey">How it works</a>
+      <a href="#install">Install guide</a>
+      <a class="nav-dl" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- First viewport: the duplicate book -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <h1 id="hero-title" class="hero-title">Write it on your desktop.<br><span>It’s already on your phone.</span></h1>
+      <p class="hero-lede">Sticky notes puts notes, lists and reminders right on your Windows desktop, each in its own little window. Sign in with Google and the same notes are on your Android phone within seconds.</p>
+
+      <div class="book" id="download">
+        <article class="sheet sheet-original" aria-labelledby="orig-label">
+          <div class="sheet-head">
+            <span id="orig-label" class="sheet-kind">Original · desktop</span>
+            <span class="serial">No. 0001</span>
+          </div>
+          <label class="write-label" for="carbon-input">Write on the top sheet</label>
+          <textarea id="carbon-input" class="hand write" rows="3" maxlength="60" spellcheck="false">buy batteries
+call mum at 6</textarea>
+          <div class="stub">
+            <a class="dl" href="downloads/StickyNotes-Setup.exe" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>
+              <span>Download for Windows</span>
+            </a>
+            <p class="dl-meta">Setup · <span class="num">2 MB</span> · Windows 10 and 11 · v<span class="num">1.0.0</span></p>
+          </div>
+        </article>
+
+        <article class="sheet sheet-copy" aria-labelledby="copy-label">
+          <div class="sheet-head">
+            <span id="copy-label" class="sheet-kind">Copy · phone</span>
+            <span class="serial">No. 0001</span>
+          </div>
+          <p class="carbon-note">Arrives on the copy:</p>
+          <p class="hand carbon" id="carbon-output" aria-live="polite">buy batteries<br>call mum at 6</p>
+          <div class="stub">
+            <a class="dl" href="downloads/StickyNotes.apk" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>
+              <span>Download for Android</span>
+            </a>
+            <p class="dl-meta">APK · <span class="num">56 MB</span> · Android 7.0 or newer · v<span class="num">1.0.0</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll journey -->
+  <section class="journey" id="journey" aria-labelledby="journey-title">
+    <div class="stage" data-stage>
+      <div class="wrap stage-inner">
+        <div class="steps">
+          <h2 id="journey-title" class="steps-title">One note, two screens</h2>
+          <ol class="step-list">
+            <li data-step="1"><b>Click the + on your desktop.</b> A note opens right there, the size of the note and nothing more.</li>
+            <li data-step="2"><b>Write, type or say it.</b> It saves as you go.</li>
+            <li data-step="3"><b>Your phone has it in about 2 seconds.</b> No save button, no sending.</li>
+            <li data-step="4"><b>Tick it off on your phone.</b> It’s ticked on your desktop too.</li>
+          </ol>
+        </div>
+
+        <div class="scene" aria-hidden="true">
+          <div class="desk">
+            <div class="screen">
+              <div class="d-note d-note-pink"><i></i><span>dentist</span><span>fri 10:30</span></div>
+              <div class="slot slot-desk" data-slot="desk"></div>
+              <span class="plus" data-plus><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></span>
+            </div>
+            <div class="stand"></div>
+          </div>
+
+          <div class="wire" data-wire>
+            <svg class="path" data-path><path d="" /></svg>
+            <span class="sync-tag" data-synctag>synced · about 2 s</span>
+          </div>
+
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="p-bar"><span>Notes</span><i>S</i></div>
+              <div class="slot slot-phone" data-slot="phone"></div>
+              <div class="p-item p-pin"><span>Pinned</span>wifi password on the router</div>
+              <div class="p-item p-rem"><span class="due">Overdue</span>renew bus pass</div>
+              <div class="p-item">recipe: dal tadka</div>
+              <span class="p-fab"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></span>
+            </div>
+          </div>
+
+          <!-- The travelling note -->
+          <div class="traveller" data-traveller>
+            <ul class="t-list">
+              <li data-item="0"><span class="box"><svg viewBox="0 0 16 16"><path d="M3.5 8.5 7 12l6-8"/></svg></span><span class="t-text">buy batteries</span></li>
+              <li data-item="1"><span class="box"><svg viewBox="0 0 16 16"><path d="M3.5 8.5 7 12l6-8"/></svg></span><span class="t-text">call mum at 6</span></li>
+            </ul>
+            <span class="fold"></span>
+          </div>
+          <span class="tap" data-tap></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What goes on a note -->
+  <section class="sheet-section kinds" aria-labelledby="kinds-title">
+    <div class="wrap">
+      <div class="paper paper-white">
+        <div class="paper-head"><h2 id="kinds-title">Whatever you need to jot down</h2><span class="serial">No. 0002</span></div>
+        <div class="pinboard">
+          <figure class="pn pn-text">
+            <p class="hand">Text notes grow and shrink their writing to fill the note.</p>
+            <figcaption>Text note</figcaption>
+          </figure>
+          <figure class="pn pn-list">
+            <ul class="hand">
+              <li class="done"><span class="box"><svg viewBox="0 0 16 16"><path d="M3.5 8.5 7 12l6-8"/></svg></span>milk</li>
+              <li><span class="box"></span>Enter adds an item</li>
+              <li><span class="box"></span>Backspace on an empty one removes it</li>
+            </ul>
+            <figcaption>List</figcaption>
+          </figure>
+          <figure class="pn pn-ink">
+            <svg viewBox="0 0 200 90" class="ink"><path d="M10 60c10-30 22-38 26-20s-8 30 4 22 14-34 24-30 0 30 12 26 10-22 18-20 2 20 12 18M120 50c6-14 18-14 20 0s-12 16-14 6M150 34c-2 16 0 30 6 30s14-24 18-26"/></svg>
+            <figcaption>Handwriting with a mouse, pen or finger</figcaption>
+          </figure>
+          <figure class="pn pn-voice">
+            <p class="hand">pick up the dry cleaning on the way home</p>
+            <figcaption><svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4"/></svg>Said out loud, typed for you</figcaption>
+          </figure>
+          <figure class="pn pn-rem">
+            <p class="hand">submit tax form</p>
+            <p class="chip">Due Fri 31 Jan, 5:00 pm</p>
+            <p class="alerts">Your phone alerts you <b>1 day</b>, <b>1 hour</b>, <b>10 min</b> and <b>5 min</b> before.</p>
+            <figcaption>Reminder</figcaption>
+          </figure>
+        </div>
+        <p class="paper-foot">On the desktop, drag a note by its top strip and resize it from the folded corner. Pin it to the desktop, or tuck it away in All notes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How sync works -->
+  <section class="sheet-section sync" aria-labelledby="sync-title">
+    <div class="wrap">
+      <div class="paper paper-yellow">
+        <div class="paper-head"><h2 id="sync-title">How your notes keep up with you</h2><span class="serial">No. 0003</span></div>
+        <dl class="ledger">
+          <div><dt>Sign in once</dt><dd>with your Google account on each device</dd></div>
+          <div><dt>Syncs</dt><dd>about every <span class="num">20</span> seconds, and <span class="num">2</span> seconds after you change something</dd></div>
+          <div><dt>Offline</dt><dd>changes wait and upload when you’re back</dd></div>
+          <div><dt>Edited in two places</dt><dd>the newest change wins, and a note you’re typing in isn’t overwritten</dd></div>
+          <div><dt>Deleted</dt><dd>on one device, gone from all of them</dd></div>
+        </dl>
+        <blockquote class="pull"><p>“A note written on one device shows up everywhere within seconds.”</p><footer>The one job Sticky notes is built to do</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Install -->
+  <section class="sheet-section install" id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title" class="on-carbon-title">Installing takes a minute</h2>
+      <div class="install-pair">
+        <div class="paper paper-white inst inst-win">
+          <div class="paper-head"><h3>On Windows</h3><span class="serial">No. 0004</span></div>
+          <ol class="howto">
+            <li>Download <code>StickyNotes-Setup.exe</code> and open it.</li>
+            <li><span class="warn"><strong>Windows may warn you</strong> with “Windows protected your PC”.</span> The installer isn’t signed yet, so click <b>More info</b>, then <b>Run anyway</b>.</li>
+            <li>Choose whether it starts with Windows, then finish. A round <b>+</b> appears on your desktop.</li>
+            <li>Right-click the <b>+</b> and choose <b>Sign in with Google</b>.</li>
+          </ol>
+          <a class="dl dl-small" href="downloads/StickyNotes-Setup.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>Download for Windows</span></a>
+        </div>
+        <div class="paper paper-pink inst inst-and">
+          <div class="paper-head"><h3>On Android</h3><span class="serial">No. 0005</span></div>
+          <ol class="howto">
+            <li>On your phone, download <code>StickyNotes.apk</code> and open it.</li>
+            <li><span class="warn"><strong>Android will ask first</strong> because the app isn’t from the Play Store.</span> Allow your browser to install unknown apps.</li>
+            <li>Tap <b>Install</b>, then open Sticky notes.</li>
+            <li>Sign in with the same Google account, and allow notifications so reminders can reach you.</li>
+          </ol>
+          <a class="dl dl-small" href="downloads/StickyNotes.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>Download for Android</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p class="foot-line">Notes that stay <span class="hand">right where you put them.</span></p>
+    <div class="foot-row">
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#journey">How it works</a>
+        <a href="#install">Install guide</a>
+        <a href="downloads/StickyNotes-Setup.exe" download>Windows setup</a>
+        <a href="downloads/StickyNotes.apk" download>Android APK</a>
+      </nav>
+      <p class="foot-meta">Sticky notes · version <span class="num">1.0.0</span> · Windows 10 and 11 · Android 7.0 or newer</p>
+    </div>
+    <p class="foot-small">Your notes are kept under your own Google sign-in.</p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -65,7 +65,7 @@ code{font:600 .9em/1 ui-monospace,"Cascadia Mono",Consolas,monospace;font-varian
 .top{position:relative;z-index:5}
 .top-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;white-space:nowrap}
-.mark{width:30px;height:30px}
+.mark{width:34px;height:34px}
 .top nav{display:flex;align-items:center;gap:clamp(12px,3vw,32px);font-weight:600;font-size:16px}
 .top nav a{text-decoration:none;white-space:nowrap;padding-block:8px}
 .top nav a:hover{text-decoration:underline}
